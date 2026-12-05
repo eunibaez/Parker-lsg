@@ -3,17 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <!-- EDIT HERE: Update the page title and description for SEO -->
-  <title>Parker LSG | Parker Laser Service Group — Texas &amp; Nationwide</title>
-  <meta name="description" content="Parker Laser Service Group (Parker LSG) — Based in Texas, delivering operational excellence, technology integration, and engineering support for industrial laser systems nationwide." />
+  <title>Parker Laser Service Group, LLC | Legacy CO2 Industrial Laser Service &amp; Parts</title>
+  <meta name="description" content="Parker Laser Service Group, LLC — Specialized field service, repair, and QC-certified replacement parts for legacy CO2 industrial laser cutting systems across North, Central, and South America." />
 
-  <!-- Tailwind CSS CDN for rapid, responsive styling -->
+  <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
 
-  <!-- Google Fonts: Inter for crisp industrial typography -->
+  <!-- Google Fonts: Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
 
   <script>
     tailwind.config = {
@@ -23,10 +22,24 @@
             sans: ['Inter', 'sans-serif'],
           },
           colors: {
-            slateDark: '#0B1120',
-            slateCard: '#111827',
-            laserCyan: '#06B6D4',
-            laserRed: '#EF4444',
+            plsgRed: {
+              50: '#FDF2F2',
+              100: '#FCE4E5',
+              500: '#C8232B',
+              600: '#B81D24',
+              700: '#99161C',
+              800: '#7A1116',
+            },
+            plsgCharcoal: {
+              50: '#F5F7F9',
+              100: '#ECEFF3',
+              200: '#D8DEE6',
+              400: '#7C8798',
+              600: '#475363',
+              800: '#1F2A38',
+              900: '#18222F',
+              950: '#101720',
+            }
           }
         }
       }
@@ -34,10 +47,10 @@
   </script>
 
   <style>
-    /* Smooth transitions for tab switching */
+    /* Smooth tab panel transitions */
     .tab-panel {
       display: none;
-      animation: fadeIn 0.3s ease-in-out;
+      animation: fadeIn 0.28s ease-out;
     }
     .tab-panel.active {
       display: block;
@@ -47,78 +60,79 @@
       to { opacity: 1; transform: translateY(0); }
     }
 
-    /* Subtle precision grid background pattern for hero */
-    .precision-grid {
-      background-image: 
-        linear-gradient(to right, rgba(6, 182, 212, 0.08) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(6, 182, 212, 0.08) 1px, transparent 1px);
-      background-size: 40px 40px;
+    /* Subtle precision architectural grid on crisp white hero */
+    .white-precision-grid {
+      background-color: #FFFFFF;
+      background-image:
+        linear-gradient(to right, rgba(184, 29, 36, 0.045) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(24, 34, 47, 0.045) 1px, transparent 1px);
+      background-size: 44px 44px;
     }
   </style>
 </head>
-<body class="bg-slate-50 text-slate-900 font-sans antialiased flex flex-col min-h-screen selection:bg-cyan-500 selection:text-white">
+<body class="bg-white text-plsgCharcoal-800 font-sans antialiased flex flex-col min-h-screen selection:bg-plsgRed-600 selection:text-white">
 
   <!-- ===================================================================== -->
-  <!-- HEADER & NAVIGATION                                                   -->
+  <!-- HEADER & NAVIGATION (CRISP WHITE + CRIMSON & CHARCOAL ACCENTS)        -->
   <!-- ===================================================================== -->
-  <header class="sticky top-0 z-50 bg-slate-950/95 backdrop-blur-md border-b border-slate-800 text-white shadow-lg">
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-plsgCharcoal-200 shadow-sm">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-20">
-        
-        <!-- Brand Logo & Title -->
+
+        <!-- Brand Logo & Wordmark -->
+        <!-- Places watermarked_img_9968624821395831955.jpg in the header with a clean SVG fallback if missing -->
         <button onclick="switchTab('home')" class="flex items-center gap-3 text-left group focus:outline-none">
-          <!-- Custom Geometric Laser-Beam SVG Icon -->
-          <div class="w-10 h-10 rounded-xl bg-slate-900 border border-cyan-500/40 flex items-center justify-center shadow-inner group-hover:border-cyan-400 transition">
-            <svg class="w-6 h-6" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <!-- Emitter Housing -->
-              <path d="M11 4H21L19 10H13L11 4Z" fill="#94A3B8"/>
-              <!-- Focused Laser Beam -->
-              <line x1="16" y1="10" x2="16" y2="25" stroke="#06B6D4" stroke-width="2.5" stroke-linecap="round"/>
-              <!-- Laser Impact Spark -->
-              <circle cx="16" cy="25" r="2.5" fill="#EF4444"/>
-              <path d="M11 22L14 24M21 22L18 24M12 27L14.5 25.5M20 27L17.5 25.5" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round"/>
-              <!-- Base Workpiece Line -->
-              <line x1="6" y1="28" x2="26" y2="28" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
-            </svg>
-          </div>
-          <div>
-            <!-- EDIT HERE: Company Name & Tagline -->
-            <span class="text-xl font-extrabold tracking-tight text-white block leading-none">
-              PARKER <span class="text-cyan-400">LSG</span>
-            </span>
-            <span class="text-[11px] uppercase tracking-widest text-slate-400 font-medium">
-              Parker Laser Service Group
-            </span>
+          <div class="h-12 sm:h-14 flex items-center justify-center overflow-hidden">
+            <img
+              src="watermarked_img_9968624821395831955.jpg"
+              alt="Parker Laser Service Group Logo"
+              class="h-full w-auto max-w-[190px] sm:max-w-[230px] object-contain"
+              onerror="this.classList.add('hidden'); document.getElementById('header-logo-fallback').classList.remove('hidden');"
+            />
+            <div id="header-logo-fallback" class="hidden flex items-center gap-3">
+              <div class="w-11 h-11 rounded-full bg-plsgCharcoal-50 border border-plsgCharcoal-200 flex items-center justify-center">
+                <svg class="w-8 h-8" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="24" cy="24" r="20" stroke="#18222F" stroke-width="2.5"/>
+                  <path d="M8 31C14.5 23.5 24.5 18 40 16.5" stroke="#B81D24" stroke-width="3" stroke-linecap="round"/>
+                  <line x1="24" y1="9" x2="24" y2="36" stroke="#B81D24" stroke-width="2.2" stroke-linecap="round"/>
+                  <circle cx="24" cy="36" r="2.6" fill="#B81D24"/>
+                </svg>
+              </div>
+              <div>
+                <span class="text-xl font-black tracking-tight text-plsgCharcoal-900 block leading-none">PARKER</span>
+                <span class="text-[10px] uppercase tracking-[0.16em] text-plsgRed-600 font-bold block mt-1">Laser Service Group</span>
+              </div>
+            </div>
           </div>
         </button>
 
         <!-- Desktop Navigation Tabs (4 Tabs) -->
-        <nav class="hidden md:flex items-center space-x-2" aria-label="Main Navigation">
-          <button onclick="switchTab('home')" data-tab="home" class="nav-btn px-4 py-2.5 rounded-lg text-sm font-semibold transition-all duration-200 bg-cyan-500/15 text-cyan-400 border border-cyan-500/30">
+        <nav class="hidden md:flex items-center space-x-1.5" aria-label="Main Navigation">
+          <button onclick="switchTab('home')" data-tab="home" class="nav-btn px-4 py-2.5 rounded-xl text-sm font-semibold transition-all duration-200 bg-plsgRed-50 text-plsgRed-700 border border-plsgRed-600/25">
             Home
           </button>
-          <button onclick="switchTab('services')" data-tab="services" class="nav-btn px-4 py-2.5 rounded-lg text-sm font-semibold text-slate-300 hover:text-white hover:bg-slate-800/80 border border-transparent transition-all duration-200">
-            Services
+          <button onclick="switchTab('services')" data-tab="services" class="nav-btn px-4 py-2.5 rounded-xl text-sm font-semibold text-plsgCharcoal-600 hover:text-plsgCharcoal-900 hover:bg-plsgCharcoal-50 border border-transparent transition-all duration-200">
+            Services &amp; Parts
           </button>
-          <button onclick="switchTab('about')" data-tab="about" class="nav-btn px-4 py-2.5 rounded-lg text-sm font-semibold text-slate-300 hover:text-white hover:bg-slate-800/80 border border-transparent transition-all duration-200">
-            About Us
+          <button onclick="switchTab('equipment')" data-tab="equipment" class="nav-btn px-4 py-2.5 rounded-xl text-sm font-semibold text-plsgCharcoal-600 hover:text-plsgCharcoal-900 hover:bg-plsgCharcoal-50 border border-transparent transition-all duration-200">
+            Equipment &amp; Industries
           </button>
-          <button onclick="switchTab('contact')" data-tab="contact" class="nav-btn px-4 py-2.5 rounded-lg text-sm font-semibold text-slate-300 hover:text-white hover:bg-slate-800/80 border border-transparent transition-all duration-200">
+          <button onclick="switchTab('contact')" data-tab="contact" class="nav-btn px-4 py-2.5 rounded-xl text-sm font-semibold text-plsgCharcoal-600 hover:text-plsgCharcoal-900 hover:bg-plsgCharcoal-50 border border-transparent transition-all duration-200">
             Contact
           </button>
         </nav>
 
         <!-- Top-Right CTA & Mobile Hamburger Button -->
         <div class="flex items-center gap-3">
-          <button onclick="switchTab('contact')" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white shadow-md shadow-cyan-500/20 transition transform active:scale-95">
-            <span>Request a Quote</span>
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <button onclick="switchTab('contact')" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-bold bg-plsgRed-600 hover:bg-plsgRed-700 text-white shadow-sm transition transform active:scale-95">
+            <span>Request Service / Parts</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
             </svg>
           </button>
 
           <!-- Mobile Menu Hamburger -->
-          <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="md:hidden p-2.5 rounded-xl bg-slate-900 border border-slate-800 text-slate-300 hover:text-white focus:outline-none" aria-label="Toggle Menu">
+          <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="md:hidden p-2.5 rounded-xl bg-plsgCharcoal-50 border border-plsgCharcoal-200 text-plsgCharcoal-800 hover:bg-plsgCharcoal-100 focus:outline-none" aria-label="Toggle Menu">
             <svg id="hamburger-icon" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
             </svg>
@@ -131,22 +145,22 @@
     </div>
 
     <!-- Mobile Dropdown Navigation -->
-    <div id="mobile-menu" class="hidden md:hidden bg-slate-900 border-t border-slate-800 px-4 pt-3 pb-5 space-y-2">
-      <button onclick="switchTab('home'); toggleMobileMenu();" data-tab="home" class="mobile-nav-btn w-full text-left px-4 py-3 rounded-xl text-base font-semibold bg-cyan-500/15 text-cyan-400">
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-plsgCharcoal-200 px-4 pt-3 pb-5 space-y-2 shadow-lg">
+      <button onclick="switchTab('home'); toggleMobileMenu();" data-tab="home" class="mobile-nav-btn w-full text-left px-4 py-3 rounded-xl text-base font-bold bg-plsgRed-50 text-plsgRed-700">
         Home
       </button>
-      <button onclick="switchTab('services'); toggleMobileMenu();" data-tab="services" class="mobile-nav-btn w-full text-left px-4 py-3 rounded-xl text-base font-semibold text-slate-300 hover:bg-slate-800">
-        Services
+      <button onclick="switchTab('services'); toggleMobileMenu();" data-tab="services" class="mobile-nav-btn w-full text-left px-4 py-3 rounded-xl text-base font-semibold text-plsgCharcoal-800 hover:bg-plsgCharcoal-50">
+        Services &amp; Parts
       </button>
-      <button onclick="switchTab('about'); toggleMobileMenu();" data-tab="about" class="mobile-nav-btn w-full text-left px-4 py-3 rounded-xl text-base font-semibold text-slate-300 hover:bg-slate-800">
-        About Us
+      <button onclick="switchTab('equipment'); toggleMobileMenu();" data-tab="equipment" class="mobile-nav-btn w-full text-left px-4 py-3 rounded-xl text-base font-semibold text-plsgCharcoal-800 hover:bg-plsgCharcoal-50">
+        Equipment &amp; Industries
       </button>
-      <button onclick="switchTab('contact'); toggleMobileMenu();" data-tab="contact" class="mobile-nav-btn w-full text-left px-4 py-3 rounded-xl text-base font-semibold text-slate-300 hover:bg-slate-800">
+      <button onclick="switchTab('contact'); toggleMobileMenu();" data-tab="contact" class="mobile-nav-btn w-full text-left px-4 py-3 rounded-xl text-base font-semibold text-plsgCharcoal-800 hover:bg-plsgCharcoal-50">
         Contact
       </button>
       <div class="pt-2">
-        <button onclick="switchTab('contact'); toggleMobileMenu();" class="w-full py-3 rounded-xl text-center text-sm font-bold bg-gradient-to-r from-cyan-500 to-blue-600 text-white shadow">
-          Request a Quote
+        <button onclick="switchTab('contact'); toggleMobileMenu();" class="w-full py-3.5 rounded-xl text-center text-sm font-bold bg-plsgRed-600 hover:bg-plsgRed-700 text-white shadow-sm">
+          Request Service / Parts
         </button>
       </div>
     </div>
@@ -161,414 +175,507 @@
     <!-- TAB 1: HOME                                                         -->
     <!-- =================================================================== -->
     <section id="tab-home" class="tab-panel active">
-      
-      <!-- Hero Section -->
-      <div class="relative bg-slate-950 text-white overflow-hidden precision-grid border-b border-slate-800">
-        <!-- Subtle ambient glow accents -->
-        <div class="absolute -top-24 -right-24 w-96 h-96 bg-cyan-500/15 rounded-full blur-3xl pointer-events-none"></div>
-        <div class="absolute bottom-0 left-1/4 w-72 h-72 bg-red-500/10 rounded-full blur-3xl pointer-events-none"></div>
 
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28 relative z-10">
-          <div class="max-w-3xl">
-            <!-- Status / Specialty Badge -->
-            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-900/90 border border-cyan-500/30 text-cyan-400 text-xs font-semibold uppercase tracking-wider mb-6">
-              <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
-              Texas, United States &bull; Est. June 2024 &bull; Nationwide Support
+      <!-- Crisp White Hero Section with Crimson & Charcoal Accents -->
+      <div class="relative white-precision-grid border-b border-plsgCharcoal-200 overflow-hidden">
+        <!-- Subtle top crimson accent bar -->
+        <div class="h-1.5 w-full bg-gradient-to-r from-plsgRed-700 via-plsgRed-600 to-plsgCharcoal-800"></div>
+
+              <h1 class="text-3xl sm:text-5xl lg:text-[50px] font-black text-plsgCharcoal-900 tracking-tight leading-[1.12] mb-6">
+                Specialized service, repair, and replacement parts for <span class="text-plsgRed-600">legacy industrial laser cutting systems.</span>
+              </h1>
+
+              <p class="text-lg sm:text-xl text-plsgCharcoal-600 leading-relaxed mb-9 max-w-3xl">
+                Parker Laser Service Group keeps CO<sub>2</sub> laser systems running backed by more than 20 years of hands-on field experience across North, Central, and South America.
+              </p>
+
+              <!-- Dual CTAs -->
+              <div class="flex flex-col sm:flex-row gap-4">
+                <button onclick="switchTab('contact')" class="px-7 py-4 rounded-xl bg-plsgRed-600 hover:bg-plsgRed-700 text-white font-bold text-base shadow-md shadow-plsgRed-600/15 transition flex items-center justify-center gap-2">
+                  <span>Request Field Service or Parts</span>
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                  </svg>
+                </button>
+                <button onclick="switchTab('services')" class="px-7 py-4 rounded-xl bg-white hover:bg-plsgCharcoal-50 text-plsgCharcoal-900 border-2 border-plsgCharcoal-900 font-bold text-base transition flex items-center justify-center gap-2">
+                  <span>Explore Capabilities</span>
+                </button>
+              </div>
             </div>
 
-            <!-- Main Hero Headline -->
-            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight mb-6">
-              Operational Excellence in <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500">Industrial Laser Systems</span>
-            </h1>
+            <!-- Right Hero Brand Showcase & Summary Card -->
+            <div class="lg:col-span-4">
+              <div class="bg-plsgCharcoal-50 rounded-3xl p-7 border border-plsgCharcoal-200 shadow-sm">
+                <!-- Crisp Brand Showcase Block -->
+                <div class="bg-white rounded-2xl p-4 border border-plsgCharcoal-200 mb-5 flex items-center justify-center min-h-[112px]">
+                  <img
+                    src="watermarked_img_9968624821395831955.jpg"
+                    alt="Parker Laser Service Group Brand Showcase"
+                    class="max-h-24 w-auto object-contain"
+                    onerror="this.classList.add('hidden'); document.getElementById('showcase-logo-fallback').classList.remove('hidden');"
+                  />
+                  <div id="showcase-logo-fallback" class="hidden text-center py-2">
+                    <span class="text-2xl font-black tracking-tight text-plsgCharcoal-900 block">PARKER</span>
+                    <span class="text-xs font-extrabold uppercase tracking-[0.18em] text-plsgRed-600 block mt-0.5">Laser Service Group</span>
+                  </div>
+                </div>
 
-            <!-- Main Hero Subheadline -->
-            <p class="text-lg sm:text-xl text-slate-300 leading-relaxed mb-10 max-w-2xl">
-              Parker Laser Service Group (Parker LSG) partners with manufacturers and production teams to optimize workflows, elevate laser system performance, and deliver responsive engineering support.
-            </p>
-
-            <!-- Dual CTAs -->
-            <div class="flex flex-col sm:flex-row gap-4">
-              <button onclick="switchTab('services')" class="px-7 py-4 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold text-base shadow-lg shadow-cyan-500/25 transition flex items-center justify-center gap-2">
-                <span>Explore Services</span>
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                </svg>
-              </button>
-              <button onclick="switchTab('contact')" class="px-7 py-4 rounded-xl bg-slate-900 hover:bg-slate-800 text-white border border-slate-700 hover:border-slate-600 font-semibold text-base transition flex items-center justify-center gap-2">
-                <span>Get a Quote</span>
-              </button>
+                <div class="flex items-center justify-between border-b border-plsgCharcoal-200 pb-3.5 mb-4">
+                  <span class="text-xs font-extrabold uppercase tracking-widest text-plsgRed-600">Capabilities Overview</span>
+                  <span class="px-2.5 py-1 rounded-md bg-white border border-plsgCharcoal-200 text-[11px] font-bold text-plsgCharcoal-800">CO<sub>2</sub> Laser Focus</span>
+                </div>
+                <ul class="space-y-3 text-sm text-plsgCharcoal-800 font-medium">
+                  <li class="flex items-center gap-3">
+                    <span class="w-2 h-2 rounded-full bg-plsgRed-600 shrink-0"></span>
+                    <span>20+ years of specialized, hands-on field experience</span>
+                  </li>
+                  <li class="flex items-center gap-3">
+                    <span class="w-2 h-2 rounded-full bg-plsgRed-600 shrink-0"></span>
+                    <span>Diagnostics kept in-house &mdash; direct technical ownership, not subcontracted</span>
+                  </li>
+                  <li class="flex items-center gap-3">
+                    <span class="w-2 h-2 rounded-full bg-plsgRed-600 shrink-0"></span>
+                    <span>Every component ships with a QC Inspection &amp; Test Certificate</span>
+                  </li>
+                  <li class="flex items-center gap-3">
+                    <span class="w-2 h-2 rounded-full bg-plsgRed-600 shrink-0"></span>
+                    <span>Americas coverage (North, Central, and South America)</span>
+                  </li>
+                </ul>
+                <div class="mt-5 pt-4 border-t border-plsgCharcoal-200 flex items-center justify-between text-xs text-plsgCharcoal-600">
+                  <span>Direct Dispatch:</span>
+                  <a href="tel:+18179809974" class="font-bold text-plsgRed-600 hover:underline">(817) 980-9974</a>
+                </div>
+              </div>
             </div>
+
           </div>
         </div>
       </div>
 
-      <!-- 3 Key Highlights / Value Props Cards -->
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-10 relative z-20">
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <!-- WHY PARKER LASER SERVICE GROUP (5 Key Pillars) -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
+        <div class="max-w-3xl mb-12">
+          <span class="text-plsgRed-600 font-bold text-xs uppercase tracking-widest block mb-2">Proven Technical Ownership</span>
+          <h2 class="text-2xl sm:text-4xl font-extrabold text-plsgCharcoal-900">Why Parker Laser Service Group</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           
-          <!-- Highlight Card 1 -->
-          <div class="bg-white rounded-2xl p-7 shadow-md border border-slate-200/80 hover:border-cyan-400/60 transition">
-            <div class="w-12 h-12 rounded-xl bg-cyan-50 text-cyan-600 flex items-center justify-center mb-5">
-              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
-                <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
-              </svg>
+          <!-- Pillar 1 -->
+          <div class="bg-white rounded-2xl p-7 border border-plsgCharcoal-200 shadow-sm hover:border-plsgRed-600/50 transition">
+            <div class="w-11 h-11 rounded-xl bg-plsgRed-50 text-plsgRed-600 flex items-center justify-center font-black text-base mb-5 border border-plsgRed-600/15">
+              20+
             </div>
-            <h3 class="text-lg font-bold text-slate-900 mb-2">Production Workflow Optimization</h3>
-            <p class="text-slate-600 text-sm leading-relaxed">
-              Spearheading modern technology adaptation to streamline shop-floor laser operations, eliminate bottlenecks, and maximize throughput for manufacturing clients.
+            <h3 class="text-lg font-bold text-plsgCharcoal-900 mb-2">20+ Years of Specialized Experience</h3>
+            <p class="text-plsgCharcoal-600 text-sm leading-relaxed">
+              More than two decades of specialized, hands-on field experience dedicated to keeping legacy industrial CO<sub>2</sub> laser cutting systems in peak production.
             </p>
           </div>
 
-          <!-- Highlight Card 2 -->
-          <div class="bg-white rounded-2xl p-7 shadow-md border border-slate-200/80 hover:border-cyan-400/60 transition">
-            <div class="w-12 h-12 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center mb-5">
+          <!-- Pillar 2 -->
+          <div class="bg-white rounded-2xl p-7 border border-plsgCharcoal-200 shadow-sm hover:border-plsgRed-600/50 transition">
+            <div class="w-11 h-11 rounded-xl bg-plsgRed-50 text-plsgRed-600 flex items-center justify-center mb-5 border border-plsgRed-600/15">
               <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
               </svg>
             </div>
-            <h3 class="text-lg font-bold text-slate-900 mb-2">Engineering Support Initiatives</h3>
-            <p class="text-slate-600 text-sm leading-relaxed">
-              Targeted engineering diagnostics, calibration, and process refinement designed to drive measurable performance and efficiency gains across your laser assets.
+            <h3 class="text-lg font-bold text-plsgCharcoal-900 mb-2">In-House Diagnostics &amp; Ownership</h3>
+            <p class="text-plsgCharcoal-600 text-sm leading-relaxed">
+              Diagnostics kept strictly in-house—delivering direct technical ownership from initial troubleshooting through final repair, never subcontracted.
             </p>
           </div>
 
-          <!-- Highlight Card 3 -->
-          <div class="bg-white rounded-2xl p-7 shadow-md border border-slate-200/80 hover:border-cyan-400/60 transition">
-            <div class="w-12 h-12 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center mb-5">
+          <!-- Pillar 3 -->
+          <div class="bg-white rounded-2xl p-7 border border-plsgCharcoal-200 shadow-sm hover:border-plsgRed-600/50 transition">
+            <div class="w-11 h-11 rounded-xl bg-plsgRed-50 text-plsgRed-600 flex items-center justify-center mb-5 border border-plsgRed-600/15">
               <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
               </svg>
             </div>
-            <h3 class="text-lg font-bold text-slate-900 mb-2">National &amp; Global Partnerships</h3>
-            <p class="text-slate-600 text-sm leading-relaxed">
-              Collaborating directly with national and global OEM manufacturers to strengthen field service delivery, technical escalation, and equipment uptime.
+            <h3 class="text-lg font-bold text-plsgCharcoal-900 mb-2">Americas Coverage</h3>
+            <p class="text-plsgCharcoal-600 text-sm leading-relaxed">
+              Responsive on-site field service, remote technical consultation, and parts shipping across North, Central, and South America.
             </p>
+          </div>
+
+          <!-- Pillar 4 -->
+          <div class="bg-white rounded-2xl p-7 border border-plsgCharcoal-200 shadow-sm hover:border-plsgRed-600/50 transition">
+            <div class="w-11 h-11 rounded-xl bg-plsgRed-50 text-plsgRed-600 flex items-center justify-center mb-5 border border-plsgRed-600/15">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" />
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-plsgCharcoal-900 mb-2">QC Certified Components</h3>
+            <p class="text-plsgCharcoal-600 text-sm leading-relaxed">
+              Every tested, service-ready replacement component is verified before sale and ships with a formal QC Inspection &amp; Test Certificate.
+            </p>
+          </div>
+
+          <!-- Pillar 5 (Spans 2 columns on large screens for balanced grid) -->
+          <div class="bg-plsgCharcoal-50 rounded-2xl p-7 border border-plsgCharcoal-200 shadow-sm hover:border-plsgRed-600/50 transition md:col-span-2 lg:col-span-2 flex flex-col justify-center">
+            <div class="flex items-start gap-4">
+              <div class="w-11 h-11 rounded-xl bg-plsgRed-600 text-white flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-lg font-bold text-plsgCharcoal-900 mb-2">Preserving &amp; Extending Legacy Systems</h3>
+                <p class="text-plsgCharcoal-600 text-sm leading-relaxed">
+                  Focused specifically on preserving and extending proven legacy CO<sub>2</sub> laser platforms that the OEM market no longer fully supports—protecting your capital investment and avoiding unnecessary machine replacements.
+                </p>
+              </div>
+            </div>
           </div>
 
         </div>
       </div>
 
-      <!-- Featured Capabilities Preview Strip -->
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
-        <div class="bg-slate-900 rounded-3xl p-8 sm:p-12 text-white flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8 border border-slate-800 shadow-xl">
-          <div class="max-w-2xl">
-            <span class="text-cyan-400 text-xs font-bold uppercase tracking-widest block mb-2">Core Focus Areas</span>
-            <h2 class="text-2xl sm:text-3xl font-bold mb-3">Dedicated Service &amp; Technical Integration</h2>
-            <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
-              Operating out of Texas and supporting facilities nationwide and remotely, Parker LSG bridges advanced laser technology with practical, results-driven manufacturing support.
-            </p>
-            <div class="flex flex-wrap gap-2 mt-5">
-              <span class="px-3 py-1 rounded-lg bg-slate-800 text-cyan-300 text-xs font-medium border border-slate-700">Manufacturing Support</span>
-              <span class="px-3 py-1 rounded-lg bg-slate-800 text-cyan-300 text-xs font-medium border border-slate-700">Technology Integration</span>
-              <span class="px-3 py-1 rounded-lg bg-slate-800 text-cyan-300 text-xs font-medium border border-slate-700">Laser System Optimization</span>
-              <span class="px-3 py-1 rounded-lg bg-slate-800 text-cyan-300 text-xs font-medium border border-slate-700">OEM Service Partnerships</span>
+      <!-- Supported Platforms Quick Snapshot -->
+      <div class="bg-plsgCharcoal-50 border-t border-plsgCharcoal-200 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
+            <div>
+              <span class="text-plsgRed-600 font-bold text-xs uppercase tracking-widest block mb-2">Active CO<sub>2</sub> Platforms Supported</span>
+              <h2 class="text-2xl sm:text-3xl font-extrabold text-plsgCharcoal-900">Equipment &amp; Systems We Service</h2>
             </div>
-          </div>
-          <div class="shrink-0 w-full sm:w-auto">
-            <button onclick="switchTab('services')" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-white hover:bg-slate-100 text-slate-950 font-bold text-sm transition flex items-center justify-center gap-2">
-              <span>View All Services</span>
+            <button onclick="switchTab('equipment')" class="px-5 py-3 rounded-xl bg-plsgCharcoal-900 hover:bg-plsgCharcoal-800 text-white font-bold text-sm transition inline-flex items-center gap-2 self-start md:self-auto">
+              <span>Full Equipment &amp; Industries Breakdown</span>
               <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
               </svg>
             </button>
           </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3.5">
+            <div class="bg-white border border-plsgCharcoal-200 rounded-xl px-4 py-3.5 text-center font-bold text-sm text-plsgCharcoal-900 shadow-2xs">PRC</div>
+            <div class="bg-white border border-plsgCharcoal-200 rounded-xl px-4 py-3.5 text-center font-bold text-sm text-plsgCharcoal-900 shadow-2xs">Gerber Technology</div>
+            <div class="bg-white border border-plsgCharcoal-200 rounded-xl px-4 py-3.5 text-center font-bold text-sm text-plsgCharcoal-900 shadow-2xs">Data Technology</div>
+            <div class="bg-white border border-plsgCharcoal-200 rounded-xl px-4 py-3.5 text-center font-bold text-sm text-plsgCharcoal-900 shadow-2xs">Komatsu / NTC</div>
+            <div class="bg-white border border-plsgCharcoal-200 rounded-xl px-4 py-3.5 text-center font-bold text-sm text-plsgCharcoal-900 shadow-2xs">Cincinnati</div>
+            <div class="bg-white border border-plsgCharcoal-200 rounded-xl px-4 py-3.5 text-center font-bold text-sm text-plsgCharcoal-900 shadow-2xs">HK</div>
+            <div class="bg-white border border-plsgCharcoal-200 rounded-xl px-4 py-3.5 text-center font-bold text-sm text-plsgCharcoal-900 shadow-2xs">Preco</div>
+            <div class="bg-white border border-plsgCharcoal-200 rounded-xl px-4 py-3.5 text-center font-bold text-sm text-plsgCharcoal-900 shadow-2xs">LMI</div>
+            <div class="bg-white border border-plsgCharcoal-200 rounded-xl px-4 py-3.5 text-center font-bold text-sm text-plsgCharcoal-900 shadow-2xs">Amada</div>
+            <div class="bg-white border border-plsgCharcoal-200 rounded-xl px-4 py-3.5 text-center font-bold text-sm text-plsgCharcoal-900 shadow-2xs">LaserCut</div>
+          </div>
         </div>
       </div>
 
     </section>
 
     <!-- =================================================================== -->
-    <!-- TAB 2: SERVICES                                                     -->
+    <!-- TAB 2: SERVICES & PARTS                                             -->
     <!-- =================================================================== -->
     <section id="tab-services" class="tab-panel">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        
-        <!-- Section Header -->
-        <div class="max-w-3xl mb-12">
-          <span class="text-cyan-600 font-bold text-xs uppercase tracking-widest block mb-2">Capabilities &amp; Solutions</span>
-          <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mb-4">Industrial Laser &amp; Engineering Services</h1>
-          <p class="text-slate-600 text-base sm:text-lg">
-            Parker Laser Service Group delivers specialized technical support, workflow integration, and OEM partnership solutions. Update the bracketed equipment and platform details below as needed.
+
+        <!-- Section 1: SERVICES -->
+        <div class="max-w-3xl mb-10">
+          <span class="text-plsgRed-600 font-bold text-xs uppercase tracking-widest block mb-2">Field &amp; Technical Capabilities</span>
+          <h1 class="text-3xl sm:text-4xl font-extrabold text-plsgCharcoal-900 mb-3">Services</h1>
+          <p class="text-plsgCharcoal-600 text-base sm:text-lg">
+            Direct, in-house engineering and field support to diagnose, repair, commission, and maintain legacy CO<sub>2</sub> laser cutting systems.
           </p>
         </div>
 
-        <!-- 6 Core Service Cards Grid -->
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7 mb-16">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-20">
           
           <!-- Service 1 -->
-          <div class="bg-white rounded-2xl p-7 border border-slate-200 shadow-sm hover:shadow-md hover:border-cyan-500/50 transition flex flex-col justify-between">
-            <div>
-              <div class="flex items-center justify-between mb-4">
-                <span class="px-3 py-1 rounded-full bg-cyan-50 text-cyan-700 text-xs font-bold">01 / WORKFLOW</span>
-                <span class="w-2.5 h-2.5 rounded-full bg-cyan-500"></span>
-              </div>
-              <h3 class="text-xl font-bold text-slate-900 mb-2">Production Workflow Optimization</h3>
-              <p class="text-slate-600 text-sm leading-relaxed mb-5">
-                Adapting and configuring laser technologies to streamline part flow, reduce cycle times, and eliminate production bottlenecks across manufacturing lines.
-              </p>
+          <div class="bg-white rounded-2xl p-7 border border-plsgCharcoal-200 shadow-sm hover:border-plsgRed-600/50 transition">
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-full bg-plsgRed-50 text-plsgRed-700 text-xs font-extrabold">01</span>
+              <span class="w-2.5 h-2.5 rounded-full bg-plsgRed-600"></span>
             </div>
-            <div class="pt-4 border-t border-slate-100 text-xs text-slate-500 font-medium">
-              <!-- EDIT HERE: Add specific laser platforms or software systems -->
-              Focus: [e.g., Cycle-time reduction, cell layout, process tuning]
-            </div>
+            <h3 class="text-lg font-bold text-plsgCharcoal-900 mb-2">Field Service, Diagnostics &amp; Troubleshooting</h3>
+            <p class="text-plsgCharcoal-600 text-sm leading-relaxed">
+              On-site root-cause fault isolation across resonator, high-voltage, optical beam delivery, gas-mix, and CNC motion subsystems.
+            </p>
           </div>
 
           <!-- Service 2 -->
-          <div class="bg-white rounded-2xl p-7 border border-slate-200 shadow-sm hover:shadow-md hover:border-cyan-500/50 transition flex flex-col justify-between">
-            <div>
-              <div class="flex items-center justify-between mb-4">
-                <span class="px-3 py-1 rounded-full bg-cyan-50 text-cyan-700 text-xs font-bold">02 / INTEGRATION</span>
-                <span class="w-2.5 h-2.5 rounded-full bg-amber-500"></span>
-              </div>
-              <h3 class="text-xl font-bold text-slate-900 mb-2">Technology Integration</h3>
-              <p class="text-slate-600 text-sm leading-relaxed mb-5">
-                Seamless deployment, commissioning, and technical onboarding of new laser processing equipment into existing industrial production environments.
-              </p>
+          <div class="bg-white rounded-2xl p-7 border border-plsgCharcoal-200 shadow-sm hover:border-plsgRed-600/50 transition">
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-full bg-plsgRed-50 text-plsgRed-700 text-xs font-extrabold">02</span>
+              <span class="w-2.5 h-2.5 rounded-full bg-plsgRed-600"></span>
             </div>
-            <div class="pt-4 border-t border-slate-100 text-xs text-slate-500 font-medium">
-              <!-- EDIT HERE: Add supported laser wavelengths/models -->
-              Focus: [e.g., Fiber, CO2 &amp; Diode systems / Remote &amp; On-site]
-            </div>
+            <h3 class="text-lg font-bold text-plsgCharcoal-900 mb-2">Component-Level &amp; System Repair</h3>
+            <p class="text-plsgCharcoal-600 text-sm leading-relaxed">
+              Precision bench repair and full-system restoration performed in-house with direct technical ownership—never subcontracted.
+            </p>
           </div>
 
           <!-- Service 3 -->
-          <div class="bg-white rounded-2xl p-7 border border-slate-200 shadow-sm hover:shadow-md hover:border-cyan-500/50 transition flex flex-col justify-between">
-            <div>
-              <div class="flex items-center justify-between mb-4">
-                <span class="px-3 py-1 rounded-full bg-cyan-50 text-cyan-700 text-xs font-bold">03 / ENGINEERING</span>
-                <span class="w-2.5 h-2.5 rounded-full bg-cyan-500"></span>
-              </div>
-              <h3 class="text-xl font-bold text-slate-900 mb-2">Engineering Support Initiatives</h3>
-              <p class="text-slate-600 text-sm leading-relaxed mb-5">
-                Hands-on and remote engineering support aimed at improving beam quality, cut/mark consistency, parameter libraries, and overall equipment effectiveness (OEE).
-              </p>
+          <div class="bg-white rounded-2xl p-7 border border-plsgCharcoal-200 shadow-sm hover:border-plsgRed-600/50 transition">
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-full bg-plsgRed-50 text-plsgRed-700 text-xs font-extrabold">03</span>
+              <span class="w-2.5 h-2.5 rounded-full bg-plsgRed-600"></span>
             </div>
-            <div class="pt-4 border-t border-slate-100 text-xs text-slate-500 font-medium">
-              <!-- EDIT HERE: Add engineering deliverables -->
-              Focus: [e.g., Parameter development, root-cause analysis]
-            </div>
+            <h3 class="text-lg font-bold text-plsgCharcoal-900 mb-2">Installation, Relocation &amp; System Commissioning</h3>
+            <p class="text-plsgCharcoal-600 text-sm leading-relaxed">
+              Turnkey rigging supervision, mechanical leveling, optical alignment, power verification, and production qualification for relocated or newly acquired systems.
+            </p>
           </div>
 
           <!-- Service 4 -->
-          <div class="bg-white rounded-2xl p-7 border border-slate-200 shadow-sm hover:shadow-md hover:border-cyan-500/50 transition flex flex-col justify-between">
-            <div>
-              <div class="flex items-center justify-between mb-4">
-                <span class="px-3 py-1 rounded-full bg-cyan-50 text-cyan-700 text-xs font-bold">04 / RELIABILITY</span>
-                <span class="w-2.5 h-2.5 rounded-full bg-cyan-500"></span>
-              </div>
-              <h3 class="text-xl font-bold text-slate-900 mb-2">Preventive Maintenance &amp; Diagnostics</h3>
-              <p class="text-slate-600 text-sm leading-relaxed mb-5">
-                Proactive system inspections, optical path verification, alignment checks, and rapid troubleshooting to prevent unplanned downtime.
-              </p>
+          <div class="bg-white rounded-2xl p-7 border border-plsgCharcoal-200 shadow-sm hover:border-plsgRed-600/50 transition">
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-full bg-plsgRed-50 text-plsgRed-700 text-xs font-extrabold">04</span>
+              <span class="w-2.5 h-2.5 rounded-full bg-plsgRed-600"></span>
             </div>
-            <div class="pt-4 border-t border-slate-100 text-xs text-slate-500 font-medium">
-              <!-- EDIT HERE: Add maintenance program options -->
-              Focus: [e.g., Scheduled PM plans &amp; remote triage]
-            </div>
+            <h3 class="text-lg font-bold text-plsgCharcoal-900 mb-2">Preventive Maintenance &amp; Performance Checks</h3>
+            <p class="text-plsgCharcoal-600 text-sm leading-relaxed">
+              Scheduled inspections, mode/power verification, vacuum integrity checks, and optical cleaning to maximize uptime and cut quality.
+            </p>
           </div>
 
           <!-- Service 5 -->
-          <div class="bg-white rounded-2xl p-7 border border-slate-200 shadow-sm hover:shadow-md hover:border-cyan-500/50 transition flex flex-col justify-between">
-            <div>
-              <div class="flex items-center justify-between mb-4">
-                <span class="px-3 py-1 rounded-full bg-cyan-50 text-cyan-700 text-xs font-bold">05 / PARTNERSHIPS</span>
-                <span class="w-2.5 h-2.5 rounded-full bg-amber-500"></span>
-              </div>
-              <h3 class="text-xl font-bold text-slate-900 mb-2">Manufacturer Service Partnerships</h3>
-              <p class="text-slate-600 text-sm leading-relaxed mb-5">
-                Authorized regional and remote service representation for national and global equipment manufacturers seeking trusted technical coverage in North America.
-              </p>
+          <div class="bg-white rounded-2xl p-7 border border-plsgCharcoal-200 shadow-sm hover:border-plsgRed-600/50 transition">
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-full bg-plsgRed-50 text-plsgRed-700 text-xs font-extrabold">05</span>
+              <span class="w-2.5 h-2.5 rounded-full bg-plsgRed-600"></span>
             </div>
-            <div class="pt-4 border-t border-slate-100 text-xs text-slate-500 font-medium">
-              <!-- EDIT HERE: Add OEM partnership details -->
-              Focus: [e.g., Field service, installations, warranty support]
-            </div>
+            <h3 class="text-lg font-bold text-plsgCharcoal-900 mb-2">Remote Technical Support &amp; Consultation</h3>
+            <p class="text-plsgCharcoal-600 text-sm leading-relaxed">
+              Immediate engineering guidance by phone and remote diagnostics to help your maintenance team isolate alarms and restore production fast.
+            </p>
           </div>
 
           <!-- Service 6 -->
-          <div class="bg-white rounded-2xl p-7 border border-slate-200 shadow-sm hover:shadow-md hover:border-cyan-500/50 transition flex flex-col justify-between">
-            <div>
-              <div class="flex items-center justify-between mb-4">
-                <span class="px-3 py-1 rounded-full bg-cyan-50 text-cyan-700 text-xs font-bold">06 / MANUFACTURING</span>
-                <span class="w-2.5 h-2.5 rounded-full bg-cyan-500"></span>
-              </div>
-              <h3 class="text-xl font-bold text-slate-900 mb-2">Manufacturing &amp; Laser Processing</h3>
-              <p class="text-slate-600 text-sm leading-relaxed mb-5">
-                [Placeholder: Add any direct laser cutting, marking, engraving, or custom fabrication services you offer in-house or via partner facilities.]
-              </p>
+          <div class="bg-plsgCharcoal-900 text-white rounded-2xl p-7 border border-plsgCharcoal-800 shadow-md">
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-full bg-plsgRed-600 text-white text-xs font-extrabold">PRIORITY</span>
+              <span class="w-2.5 h-2.5 rounded-full bg-plsgRed-500 animate-pulse"></span>
             </div>
-            <div class="pt-4 border-t border-slate-100 text-xs text-slate-500 font-medium">
-              <!-- EDIT HERE: Add specific material/application capabilities -->
-              Focus: [e.g., Precision marking, cutting, prototyping]
-            </div>
+            <h3 class="text-lg font-bold text-white mb-2">Emergency / Down-Machine Response for Legacy Systems</h3>
+            <p class="text-plsgCharcoal-200 text-sm leading-relaxed">
+              Rapid emergency dispatch and expedited parts fulfillment when a critical legacy CO<sub>2</sub> laser system goes down.
+            </p>
           </div>
 
         </div>
 
-        <!-- Engagement & Delivery Models Banner -->
-        <div class="bg-slate-900 rounded-3xl p-8 sm:p-10 text-white border border-slate-800">
-          <div class="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-8">
+        <!-- Section 2: PARTS & COMPONENTS -->
+        <div class="bg-plsgCharcoal-50 rounded-3xl p-8 sm:p-12 border border-plsgCharcoal-200">
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 pb-8 mb-8 border-b border-plsgCharcoal-200">
             <div>
-              <span class="text-cyan-400 text-xs font-bold uppercase tracking-widest block mb-1">Flexible Delivery</span>
-              <h2 class="text-2xl font-bold">How We Support Your Operations</h2>
+              <span class="text-plsgRed-600 font-bold text-xs uppercase tracking-widest block mb-2">Verified Inventory &amp; Sourcing</span>
+              <h2 class="text-2xl sm:text-3xl font-extrabold text-plsgCharcoal-900">Parts &amp; Components</h2>
+              <p class="text-plsgCharcoal-600 text-sm sm:text-base mt-2">
+                Tested, service-ready components—each verified before sale.
+              </p>
             </div>
-            <button onclick="switchTab('contact')" class="px-5 py-2.5 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold text-sm transition self-start md:self-auto">
-              Discuss Your Project
+            <button onclick="switchTab('contact')" class="px-6 py-3.5 rounded-xl bg-plsgRed-600 hover:bg-plsgRed-700 text-white font-bold text-sm transition self-start lg:self-auto shrink-0">
+              Check Part Availability
             </button>
           </div>
 
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-            <div class="bg-slate-800/80 border border-slate-700 rounded-xl p-5">
-              <span class="block text-cyan-400 font-bold text-sm mb-1">Remote Engineering</span>
-              <span class="text-xs text-slate-300 leading-relaxed block">Rapid diagnostics, workflow consulting, and parameter optimization from our Texas base.</span>
+          <!-- QC Certification Highlight Banner -->
+          <div class="bg-white border-l-4 border-plsgRed-600 rounded-r-2xl p-5 sm:p-6 mb-8 shadow-2xs flex items-start gap-4">
+            <div class="w-10 h-10 rounded-xl bg-plsgRed-50 text-plsgRed-600 flex items-center justify-center shrink-0">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
             </div>
-            <div class="bg-slate-800/80 border border-slate-700 rounded-xl p-5">
-              <span class="block text-cyan-400 font-bold text-sm mb-1">On-Site Deployment</span>
-              <span class="text-xs text-slate-300 leading-relaxed block">Hands-on commissioning, alignment, and production floor integration across the U.S.</span>
-            </div>
-            <div class="bg-slate-800/80 border border-slate-700 rounded-xl p-5">
-              <span class="block text-amber-400 font-bold text-sm mb-1">OEM Representation</span>
-              <span class="text-xs text-slate-300 leading-relaxed block">Dedicated service partnership programs for domestic and international manufacturers.</span>
-            </div>
-            <div class="bg-slate-800/80 border border-slate-700 rounded-xl p-5">
-              <span class="block text-cyan-400 font-bold text-sm mb-1">Custom Case Studies</span>
-              <!-- EDIT HERE: Add specific industry case studies when ready -->
-              <span class="text-xs text-slate-400 leading-relaxed block">[Placeholder: Insert specific client success stories or equipment models supported.]</span>
+            <div>
+              <h3 class="text-sm font-extrabold uppercase tracking-wider text-plsgCharcoal-900">Quality Assurance Guarantee</h3>
+              <p class="text-sm text-plsgCharcoal-600 mt-1">
+                Every component is tested, service-ready, verified before sale, and ships with a formal <strong class="text-plsgCharcoal-900">QC Inspection &amp; Test Certificate</strong>.
+              </p>
             </div>
           </div>
+
+          <!-- 6 Parts Categories Grid -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            <div class="bg-white rounded-2xl p-6 border border-plsgCharcoal-200 flex items-start gap-3.5">
+              <span class="w-2.5 h-2.5 rounded-full bg-plsgRed-600 mt-2 shrink-0"></span>
+              <div>
+                <h4 class="font-bold text-plsgCharcoal-900 text-base">High-Voltage Power Supplies</h4>
+                <p class="text-xs text-plsgCharcoal-600 mt-1">Tested HV modules and excitation power units verified under load.</p>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-2xl p-6 border border-plsgCharcoal-200 flex items-start gap-3.5">
+              <span class="w-2.5 h-2.5 rounded-full bg-plsgRed-600 mt-2 shrink-0"></span>
+              <div>
+                <h4 class="font-bold text-plsgCharcoal-900 text-base">Optics, Mirrors &amp; Cutting-Head Components</h4>
+                <p class="text-xs text-plsgCharcoal-600 mt-1">Focusing lenses, phase retarders, beam benders, nozzles, and height sensors.</p>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-2xl p-6 border border-plsgCharcoal-200 flex items-start gap-3.5">
+              <span class="w-2.5 h-2.5 rounded-full bg-plsgRed-600 mt-2 shrink-0"></span>
+              <div>
+                <h4 class="font-bold text-plsgCharcoal-900 text-base">Control, Interface &amp; Amplifier Boards</h4>
+                <p class="text-xs text-plsgCharcoal-600 mt-1">Bench-tested control PCBs, I/O interface cards, and RF/DC amplifier boards.</p>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-2xl p-6 border border-plsgCharcoal-200 flex items-start gap-3.5">
+              <span class="w-2.5 h-2.5 rounded-full bg-plsgRed-600 mt-2 shrink-0"></span>
+              <div>
+                <h4 class="font-bold text-plsgCharcoal-900 text-base">Resonator, Gas-Mix &amp; Vacuum Components</h4>
+                <p class="text-xs text-plsgCharcoal-600 mt-1">Turbine blowers, vacuum pumps, mass-flow controllers, valves, and discharge assemblies.</p>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-2xl p-6 border border-plsgCharcoal-200 flex items-start gap-3.5">
+              <span class="w-2.5 h-2.5 rounded-full bg-plsgRed-600 mt-2 shrink-0"></span>
+              <div>
+                <h4 class="font-bold text-plsgCharcoal-900 text-base">Drives, Sensors &amp; Motion-System Parts</h4>
+                <p class="text-xs text-plsgCharcoal-600 mt-1">Servo amplifiers, encoders, limit switches, and precision axis drive components.</p>
+              </div>
+            </div>
+
+            <div class="bg-plsgRed-50 rounded-2xl p-6 border border-plsgRed-600/25 flex items-start gap-3.5">
+              <span class="w-2.5 h-2.5 rounded-full bg-plsgRed-600 mt-2 shrink-0"></span>
+              <div>
+                <h4 class="font-bold text-plsgRed-800 text-base">Sourcing of Hard-to-Find Legacy PRC &amp; Datatech Parts</h4>
+                <p class="text-xs text-plsgCharcoal-800 mt-1">Specialized sourcing and verification for discontinued PRC and Data Technology assemblies.</p>
+              </div>
+            </div>
+          </div>
+
         </div>
 
       </div>
     </section>
 
     <!-- =================================================================== -->
-    <!-- TAB 3: ABOUT US                                                     -->
+    <!-- TAB 3: EQUIPMENT & INDUSTRIES                                       -->
     <!-- =================================================================== -->
-    <section id="tab-about" class="tab-panel">
+    <section id="tab-equipment" class="tab-panel">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        
-        <!-- Top Grid: Company Story & Leadership Pillars -->
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start mb-16">
-          
-          <!-- Left Column: Company Overview & Leadership -->
-          <div class="lg:col-span-7">
-            <span class="text-cyan-600 font-bold text-xs uppercase tracking-widest block mb-2">About Parker Laser Service Group</span>
-            <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mb-6">
-              Delivering Exceptional Service &amp; Operational Excellence.
-            </h1>
-            
-            <div class="space-y-4 text-slate-600 text-base leading-relaxed mb-8">
-              <p>
-                Founded in <strong>June 2024</strong> and headquartered in <strong>Texas, United States</strong>, <strong>Parker Laser Service Group (Parker LSG)</strong> was built with a singular focus: helping manufacturers and equipment partners achieve peak operational performance through modern laser technology and responsive engineering support.
-              </p>
-              <p>
-                Led directly by the Business Owner, Parker LSG combines deep manufacturing expertise with agile remote and on-site service delivery—bridging the gap between complex industrial laser systems and day-to-day shop-floor productivity.
-              </p>
-              <!-- EDIT HERE: Optional space to add founder name or additional background -->
-              <p class="text-sm text-slate-500 italic">
-                <!-- EDIT HERE: Add your name or specific certifications if desired -->
-                [Placeholder: Add Business Owner name, industry certifications, or specific laser OEM credentials here.]
-              </p>
-            </div>
 
-            <!-- Leadership & Mission Statement Box -->
-            <div class="bg-slate-900 text-white border-l-4 border-cyan-500 rounded-r-2xl p-6 shadow-md">
-              <div class="flex items-center justify-between mb-2">
-                <h3 class="text-xs font-bold uppercase tracking-widest text-cyan-400">Leadership Commitment</h3>
-                <span class="text-xs text-slate-400">Business Owner &bull; Jun 2024 – Present</span>
-              </div>
-              <p class="text-slate-200 text-sm sm:text-base leading-relaxed">
-                "Dedicated to leading Parker Laser Service Group in delivering exceptional service and operational excellence—empowering clients through smart technology adaptation, disciplined engineering support, and trusted global manufacturer partnerships."
-              </p>
-            </div>
+        <!-- Section 1: EQUIPMENT SUPPORTED -->
+        <div class="max-w-3xl mb-10">
+          <span class="text-plsgRed-600 font-bold text-xs uppercase tracking-widest block mb-2">Legacy Laser Expertise</span>
+          <h1 class="text-3xl sm:text-4xl font-extrabold text-plsgCharcoal-900 mb-3">Equipment Supported</h1>
+          <p class="text-plsgCharcoal-600 text-base sm:text-lg">
+            CO<sub>2</sub> laser platforms in active operation that we support across North, Central, and South America:
+          </p>
+        </div>
+
+        <!-- 10 Active CO2 Laser Platforms Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 mb-6">
+          <div class="bg-white rounded-2xl p-6 border border-plsgCharcoal-200 shadow-2xs hover:border-plsgRed-600 transition">
+            <span class="text-xs font-extrabold text-plsgRed-600 block mb-1">PLATFORM 01</span>
+            <h3 class="text-lg font-extrabold text-plsgCharcoal-900">PRC</h3>
           </div>
-
-          <!-- Right Column: Core Pillars & Achievements -->
-          <div class="lg:col-span-5 bg-white rounded-3xl p-8 border border-slate-200 shadow-sm">
-            <h2 class="text-xl font-bold text-slate-900 mb-6">Core Pillars &amp; Impact</h2>
-            
-            <ul class="space-y-5">
-              <li class="flex items-start gap-4">
-                <div class="w-7 h-7 rounded-full bg-cyan-100 text-cyan-600 flex items-center justify-center shrink-0 mt-0.5">
-                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
-                  </svg>
-                </div>
-                <div>
-                  <h4 class="font-bold text-slate-900 text-sm">Workflow Technology Adaptation</h4>
-                  <p class="text-slate-600 text-xs mt-1 leading-relaxed">Spearheaded the adaptation of technology to optimize production workflows and maximize output for manufacturing clients.</p>
-                </div>
-              </li>
-
-              <li class="flex items-start gap-4">
-                <div class="w-7 h-7 rounded-full bg-cyan-100 text-cyan-600 flex items-center justify-center shrink-0 mt-0.5">
-                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
-                  </svg>
-                </div>
-                <div>
-                  <h4 class="font-bold text-slate-900 text-sm">Engineering Support Initiatives</h4>
-                  <p class="text-slate-600 text-xs mt-1 leading-relaxed">Developed targeted engineering support programs aimed at measurable system performance and process efficiency improvements.</p>
-                </div>
-              </li>
-
-              <li class="flex items-start gap-4">
-                <div class="w-7 h-7 rounded-full bg-amber-100 text-amber-600 flex items-center justify-center shrink-0 mt-0.5">
-                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
-                  </svg>
-                </div>
-                <div>
-                  <h4 class="font-bold text-slate-900 text-sm">National &amp; Global OEM Partnerships</h4>
-                  <p class="text-slate-600 text-xs mt-1 leading-relaxed">Fostered strategic service partnerships with national and global manufacturers to elevate field and remote service delivery.</p>
-                </div>
-              </li>
-
-              <li class="flex items-start gap-4">
-                <div class="w-7 h-7 rounded-full bg-cyan-100 text-cyan-600 flex items-center justify-center shrink-0 mt-0.5">
-                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
-                  </svg>
-                </div>
-                <div>
-                  <h4 class="font-bold text-slate-900 text-sm">Agile Remote &amp; Regional Execution</h4>
-                  <p class="text-slate-600 text-xs mt-1 leading-relaxed">Based in Texas with remote-first technical responsiveness, ensuring rapid engineering escalation wherever your facility operates.</p>
-                </div>
-              </li>
-            </ul>
+          <div class="bg-white rounded-2xl p-6 border border-plsgCharcoal-200 shadow-2xs hover:border-plsgRed-600 transition">
+            <span class="text-xs font-extrabold text-plsgRed-600 block mb-1">PLATFORM 02</span>
+            <h3 class="text-lg font-extrabold text-plsgCharcoal-900">Gerber Technology</h3>
+          </div>
+          <div class="bg-white rounded-2xl p-6 border border-plsgCharcoal-200 shadow-2xs hover:border-plsgRed-600 transition">
+            <span class="text-xs font-extrabold text-plsgRed-600 block mb-1">PLATFORM 03</span>
+            <h3 class="text-lg font-extrabold text-plsgCharcoal-900">Data Technology</h3>
+          </div>
+          <div class="bg-white rounded-2xl p-6 border border-plsgCharcoal-200 shadow-2xs hover:border-plsgRed-600 transition">
+            <span class="text-xs font-extrabold text-plsgRed-600 block mb-1">PLATFORM 04</span>
+            <h3 class="text-lg font-extrabold text-plsgCharcoal-900">Komatsu / NTC</h3>
+          </div>
+          <div class="bg-white rounded-2xl p-6 border border-plsgCharcoal-200 shadow-2xs hover:border-plsgRed-600 transition">
+            <span class="text-xs font-extrabold text-plsgRed-600 block mb-1">PLATFORM 05</span>
+            <h3 class="text-lg font-extrabold text-plsgCharcoal-900">Cincinnati</h3>
+          </div>
+          <div class="bg-white rounded-2xl p-6 border border-plsgCharcoal-200 shadow-2xs hover:border-plsgRed-600 transition">
+            <span class="text-xs font-extrabold text-plsgRed-600 block mb-1">PLATFORM 06</span>
+            <h3 class="text-lg font-extrabold text-plsgCharcoal-900">HK</h3>
+          </div>
+          <div class="bg-white rounded-2xl p-6 border border-plsgCharcoal-200 shadow-2xs hover:border-plsgRed-600 transition">
+            <span class="text-xs font-extrabold text-plsgRed-600 block mb-1">PLATFORM 07</span>
+            <h3 class="text-lg font-extrabold text-plsgCharcoal-900">Preco</h3>
+          </div>
+          <div class="bg-white rounded-2xl p-6 border border-plsgCharcoal-200 shadow-2xs hover:border-plsgRed-600 transition">
+            <span class="text-xs font-extrabold text-plsgRed-600 block mb-1">PLATFORM 08</span>
+            <h3 class="text-lg font-extrabold text-plsgCharcoal-900">LMI</h3>
+          </div>
+          <div class="bg-white rounded-2xl p-6 border border-plsgCharcoal-200 shadow-2xs hover:border-plsgRed-600 transition">
+            <span class="text-xs font-extrabold text-plsgRed-600 block mb-1">PLATFORM 09</span>
+            <h3 class="text-lg font-extrabold text-plsgCharcoal-900">Amada</h3>
+          </div>
+          <div class="bg-white rounded-2xl p-6 border border-plsgCharcoal-200 shadow-2xs hover:border-plsgRed-600 transition">
+            <span class="text-xs font-extrabold text-plsgRed-600 block mb-1">PLATFORM 10</span>
+            <h3 class="text-lg font-extrabold text-plsgCharcoal-900">LaserCut</h3>
           </div>
         </div>
 
-        <!-- Company Snapshot Banner -->
-        <div class="bg-slate-950 rounded-3xl p-8 sm:p-12 text-white border border-slate-800 shadow-xl">
-          <div class="text-center max-w-2xl mx-auto mb-10">
-            <span class="text-cyan-400 text-xs font-bold uppercase tracking-widest block mb-2">Company Overview</span>
-            <h2 class="text-2xl sm:text-3xl font-bold">Parker LSG at a Glance</h2>
+        <!-- Associated Subsystems Note -->
+        <div class="bg-plsgCharcoal-50 border border-plsgCharcoal-200 rounded-2xl px-6 py-4 mb-16 flex items-center gap-3">
+          <span class="w-2.5 h-2.5 rounded-full bg-plsgRed-600 shrink-0"></span>
+          <p class="text-sm sm:text-base font-semibold text-plsgCharcoal-800">
+            Plus associated motion systems, controls, optics, and power electronics.
+          </p>
+        </div>
+
+        <!-- Section 2: INDUSTRIES & MARKETS SERVED -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+          
+          <div class="lg:col-span-7">
+            <span class="text-plsgRed-600 font-bold text-xs uppercase tracking-widest block mb-2">Production Sectors</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-plsgCharcoal-900 mb-6">Industries &amp; Markets Served</h2>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div class="bg-white rounded-2xl p-6 border border-plsgCharcoal-200 shadow-2xs">
+                <div class="w-9 h-9 rounded-lg bg-plsgRed-50 text-plsgRed-600 flex items-center justify-center font-extrabold text-sm mb-3">01</div>
+                <h3 class="text-base font-bold text-plsgCharcoal-900 mb-1.5">Diemaking &amp; Packaging</h3>
+                <p class="text-xs text-plsgCharcoal-600 leading-relaxed">Steel rule die / dieboard laser cutting systems requiring tight kerf accuracy and reliable daily throughput.</p>
+              </div>
+
+              <div class="bg-white rounded-2xl p-6 border border-plsgCharcoal-200 shadow-2xs">
+                <div class="w-9 h-9 rounded-lg bg-plsgRed-50 text-plsgRed-600 flex items-center justify-center font-extrabold text-sm mb-3">02</div>
+                <h3 class="text-base font-bold text-plsgCharcoal-900 mb-1.5">Metal Cutting &amp; Fabrication</h3>
+                <p class="text-xs text-plsgCharcoal-600 leading-relaxed">High-power industrial CO<sub>2</sub> sheet and plate cutting systems in job shops and OEM fabrication plants.</p>
+              </div>
+
+              <div class="bg-white rounded-2xl p-6 border border-plsgCharcoal-200 shadow-2xs">
+                <div class="w-9 h-9 rounded-lg bg-plsgRed-50 text-plsgRed-600 flex items-center justify-center font-extrabold text-sm mb-3">03</div>
+                <h3 class="text-base font-bold text-plsgCharcoal-900 mb-1.5">Welding &amp; Joining</h3>
+                <p class="text-xs text-plsgCharcoal-600 leading-relaxed">Precision laser welding systems demanding stable resonator output and repeatable beam delivery.</p>
+              </div>
+
+              <div class="bg-white rounded-2xl p-6 border border-plsgCharcoal-200 shadow-2xs">
+                <div class="w-9 h-9 rounded-lg bg-plsgRed-50 text-plsgRed-600 flex items-center justify-center font-extrabold text-sm mb-3">04</div>
+                <h3 class="text-base font-bold text-plsgCharcoal-900 mb-1.5">Laser Processing &amp; Manufacturing</h3>
+                <p class="text-xs text-plsgCharcoal-600 leading-relaxed">General industrial laser processing, converting, and related manufacturing markets.</p>
+              </div>
+            </div>
           </div>
 
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 text-center">
-            <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800">
-              <div class="text-2xl sm:text-3xl font-extrabold text-cyan-400 mb-1">Texas, USA</div>
-              <div class="text-sm font-semibold text-white">Headquarters</div>
-              <div class="text-xs text-slate-400 mt-1">Serving clients nationwide &amp; remotely</div>
-            </div>
-            <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800">
-              <div class="text-2xl sm:text-3xl font-extrabold text-cyan-400 mb-1">June 2024</div>
-              <div class="text-sm font-semibold text-white">Established</div>
-              <div class="text-xs text-slate-400 mt-1">Owner-led operational excellence</div>
-            </div>
-            <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800">
-              <div class="text-2xl sm:text-3xl font-extrabold text-amber-400 mb-1">Global OEMs</div>
-              <div class="text-sm font-semibold text-white">Service Partnerships</div>
-              <div class="text-xs text-slate-400 mt-1">National &amp; international alignment</div>
-            </div>
-            <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800">
-              <div class="text-2xl sm:text-3xl font-extrabold text-cyan-400 mb-1">End-to-End</div>
-              <div class="text-sm font-semibold text-white">Workflow Focus</div>
-              <div class="text-xs text-slate-400 mt-1">Integration &amp; efficiency gains</div>
-            </div>
+          <!-- Section 3: Why Parker Laser Service Group Summary Card -->
+          <div class="lg:col-span-5 bg-plsgCharcoal-900 text-white rounded-3xl p-8 border border-plsgCharcoal-800 shadow-lg">
+            <span class="text-plsgRed-500 text-xs font-extrabold uppercase tracking-widest block mb-2">Direct Technical Ownership</span>
+            <h3 class="text-2xl font-extrabold text-white mb-5">Why Parker Laser Service Group</h3>
+
+            <ul class="space-y-4 text-sm text-plsgCharcoal-100 mb-8">
+              <li class="flex items-start gap-3">
+                <span class="w-5 h-5 rounded-full bg-plsgRed-600 text-white flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">&#10003;</span>
+                <span>20+ years of specialized, hands-on field experience</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-5 h-5 rounded-full bg-plsgRed-600 text-white flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">&#10003;</span>
+                <span>Diagnostics kept in-house &mdash; direct technical ownership, not subcontracted</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-5 h-5 rounded-full bg-plsgRed-600 text-white flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">&#10003;</span>
+                <span>Americas coverage (North, Central, and South America)</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-5 h-5 rounded-full bg-plsgRed-600 text-white flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">&#10003;</span>
+                <span>Every component ships with a QC Inspection &amp; Test Certificate</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-5 h-5 rounded-full bg-plsgRed-600 text-white flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">&#10003;</span>
+                <span>Focused on preserving and extending legacy systems the OEM market no longer fully supports</span>
+              </li>
+            </ul>
+
+            <button onclick="switchTab('contact')" class="w-full py-3.5 rounded-xl bg-plsgRed-600 hover:bg-plsgRed-700 text-white font-bold text-sm transition">
+              Schedule Service or Request a Quote
+            </button>
           </div>
+
         </div>
 
       </div>
@@ -579,129 +686,188 @@
     <!-- =================================================================== -->
     <section id="tab-contact" class="tab-panel">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        
+
         <div class="max-w-3xl mb-12">
-          <span class="text-cyan-600 font-bold text-xs uppercase tracking-widest block mb-2">Get In Touch</span>
-          <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mb-4">Request Service, Support, or a Partnership Consult</h1>
-          <p class="text-slate-600 text-base sm:text-lg">
-            Looking to optimize your production laser workflows, schedule engineering support, or discuss an OEM service partnership? Reach out below and Parker LSG will respond promptly.
+          <span class="text-plsgRed-600 font-bold text-xs uppercase tracking-widest block mb-2">Direct Dispatch &amp; Parts Desk</span>
+          <h1 class="text-3xl sm:text-4xl font-extrabold text-plsgCharcoal-900 mb-3">Contact Parker Laser Service Group, LLC</h1>
+          <p class="text-plsgCharcoal-600 text-base sm:text-lg">
+            Need emergency down-machine support, preventive maintenance, or QC-tested replacement parts for your CO<sub>2</sub> laser system? Reach out directly below.
           </p>
         </div>
 
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
-          
-          <!-- Left Column: Interactive Quote / Contact Form -->
-          <div class="lg:col-span-7 bg-white rounded-3xl p-8 sm:p-10 border border-slate-200 shadow-sm">
-            
-            <!-- Submission Success Alert Box (Hidden by default) -->
-            <div id="form-success-msg" class="hidden mb-6 p-5 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-900">
-              <div class="flex items-start gap-3">
-                <svg class="w-6 h-6 text-emerald-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-                </svg>
+
+          <!-- Left Column: Service & Parts Inquiry Form -->
+          <div class="lg:col-span-7 bg-white rounded-3xl p-8 sm:p-10 border border-plsgCharcoal-200 shadow-sm">
+
+            <!-- Confirmation Message Box (Hidden by default) -->
+            <div id="form-success-msg" class="hidden mb-6 p-6 rounded-2xl bg-plsgCharcoal-50 border border-plsgCharcoal-200 text-plsgCharcoal-900">
+              <div class="flex items-start gap-3.5">
+                <div class="w-8 h-8 rounded-full bg-plsgRed-600 text-white flex items-center justify-center shrink-0 mt-0.5">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                </div>
                 <div>
-                <label for="service" class="block text-sm font-semibold text-slate-800 mb-1.5">Area of Support Needed *</label>
-                <select id="service" name="service" required class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-cyan-500 focus:ring-2 focus:ring-cyan-500/20 outline-none text-sm bg-white transition">
-                  <option value="">-- Select a Service or Inquiry Type --</option>
-                  <option value="Production Workflow Optimization">Production Workflow Optimization</option>
-                  <option value="Technology Integration">Technology Integration &amp; Commissioning</option>
-                  <option value="Engineering Support">Engineering Support &amp; Performance Tuning</option>
-                  <option value="Preventive Maintenance & Diagnostics">Preventive Maintenance &amp; Diagnostics</option>
-                  <option value="Manufacturer Service Partnership">Manufacturer / OEM Service Partnership</option>
-                  <option value="Custom Laser Processing">Custom Laser Processing / Manufacturing</option>
-                  <option value="General Inquiry">General Inquiry</option>
-                </select>
+                  <h4 class="font-extrabold text-base text-plsgCharcoal-900">Service / Parts Inquiry Logged</h4>
+                  <p class="text-sm text-plsgCharcoal-600 mt-1 leading-relaxed">
+                    Thank you for contacting <strong>Parker Laser Service Group, LLC</strong>. For urgent down-machine response, call Jose Flores directly at <a href="tel:+18179809974" class="text-plsgRed-600 font-bold underline">(817) 980-9974</a> or email <a href="mailto:plsg247@gmail.com" class="text-plsgRed-600 font-bold underline">plsg247@gmail.com</a>.
+                  </p>
+                  <button onclick="resetContactForm()" class="mt-4 text-xs font-bold uppercase tracking-wider text-plsgRed-600 hover:underline">
+                    Send Another Request
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- NOTE FOR GODADDY HOSTING: To send submissions straight to plsg247@gmail.com,
+                 connect this form's action attribute to Formspree/Web3Forms or a GoDaddy PHP mail handler. -->
+            <form id="quote-form" onsubmit="handleQuoteSubmit(event)" class="space-y-5">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="fullName" class="block text-sm font-bold text-plsgCharcoal-800 mb-1.5">Full Name *</label>
+                  <input type="text" id="fullName" name="fullName" required placeholder="Your Name" class="w-full px-4 py-3 rounded-xl border border-plsgCharcoal-200 focus:border-plsgRed-600 focus:ring-2 focus:ring-plsgRed-600/15 outline-none text-sm transition" />
+                </div>
+                <div>
+                  <label for="company" class="block text-sm font-bold text-plsgCharcoal-800 mb-1.5">Company Name *</label>
+                  <input type="text" id="company" name="company" required placeholder="Company / Plant Name" class="w-full px-4 py-3 rounded-xl border border-plsgCharcoal-200 focus:border-plsgRed-600 focus:ring-2 focus:ring-plsgRed-600/15 outline-none text-sm transition" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="email" class="block text-sm font-bold text-plsgCharcoal-800 mb-1.5">Email Address *</label>
+                  <input type="email" id="email" name="email" required placeholder="you@company.com" class="w-full px-4 py-3 rounded-xl border border-plsgCharcoal-200 focus:border-plsgRed-600 focus:ring-2 focus:ring-plsgRed-600/15 outline-none text-sm transition" />
+                </div>
+                <div>
+                  <label for="phone" class="block text-sm font-bold text-plsgCharcoal-800 mb-1.5">Phone Number *</label>
+                  <input type="tel" id="phone" name="phone" required placeholder="(555) 123-4567" class="w-full px-4 py-3 rounded-xl border border-plsgCharcoal-200 focus:border-plsgRed-600 focus:ring-2 focus:ring-plsgRed-600/15 outline-none text-sm transition" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="platform" class="block text-sm font-bold text-plsgCharcoal-800 mb-1.5">Laser Platform *</label>
+                  <select id="platform" name="platform" required class="w-full px-4 py-3 rounded-xl border border-plsgCharcoal-200 focus:border-plsgRed-600 focus:ring-2 focus:ring-plsgRed-600/15 outline-none text-sm bg-white transition">
+                    <option value="">-- Select Laser Platform --</option>
+                    <option value="PRC">PRC</option>
+                    <option value="Gerber Technology">Gerber Technology</option>
+                    <option value="Data Technology">Data Technology</option>
+                    <option value="Komatsu / NTC">Komatsu / NTC</option>
+                    <option value="Cincinnati">Cincinnati</option>
+                    <option value="HK">HK</option>
+                    <option value="Preco">Preco</option>
+                    <option value="LMI">LMI</option>
+                    <option value="Amada">Amada</option>
+                    <option value="LaserCut">LaserCut</option>
+                    <option value="Other">Other CO2 Laser System</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="inquiryType" class="block text-sm font-bold text-plsgCharcoal-800 mb-1.5">Inquiry Type *</label>
+                  <select id="inquiryType" name="inquiryType" required class="w-full px-4 py-3 rounded-xl border border-plsgCharcoal-200 focus:border-plsgRed-600 focus:ring-2 focus:ring-plsgRed-600/15 outline-none text-sm bg-white transition">
+                    <option value="">-- Select Inquiry Type --</option>
+                    <option value="Field Service">Field Service / Diagnostics</option>
+                    <option value="Emergency Down-Machine">Emergency / Down-Machine Response</option>
+                    <option value="Replacement Parts">Replacement Parts &amp; Components</option>
+                    <option value="Remote Consultation">Remote Technical Consultation</option>
+                  </select>
+                </div>
               </div>
 
               <div>
-                <label for="projectDetails" class="block text-sm font-semibold text-slate-800 mb-1.5">Project, Equipment, or Workflow Details *</label>
-                <textarea id="projectDetails" name="projectDetails" rows="4" required placeholder="Tell us about your laser equipment, production goals, engineering challenge, or partnership inquiry..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-cyan-500 focus:ring-2 focus:ring-cyan-500/20 outline-none text-sm transition"></textarea>
+                <label for="message" class="block text-sm font-bold text-plsgCharcoal-800 mb-1.5">System Model, Part Number &amp; Issue Details *</label>
+                <textarea id="message" name="message" rows="4" required placeholder="Include your laser model, resonator wattage, part number(s), fault codes, or facility location..." class="w-full px-4 py-3 rounded-xl border border-plsgCharcoal-200 focus:border-plsgRed-600 focus:ring-2 focus:ring-plsgRed-600/15 outline-none text-sm transition"></textarea>
               </div>
 
-              <div>
-                <label for="fileNotes" class="block text-sm font-semibold text-slate-800 mb-1.5">System Model / Location / Timeline Notes</label>
-                <input type="text" id="fileNotes" name="fileNotes" placeholder="e.g., Facility state, laser system make/model, or preferred schedule" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-cyan-500 focus:ring-2 focus:ring-cyan-500/20 outline-none text-sm transition" />
-              </div>
-
-              <button type="submit" class="w-full py-4 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white font-bold text-base shadow-lg shadow-cyan-500/20 transition transform active:scale-[0.99]">
-                Submit Inquiry
+              <button type="submit" class="w-full py-4 rounded-xl bg-plsgRed-600 hover:bg-plsgRed-700 text-white font-bold text-base shadow-md shadow-plsgRed-600/15 transition transform active:scale-[0.99]">
+                Submit Service / Parts Request
               </button>
             </form>
           </div>
 
-          <!-- Right Column: Business Contact Info Card -->
+          <!-- Right Column: Direct Contact Information Card -->
           <div class="lg:col-span-5 space-y-6">
-            <div class="bg-slate-900 text-white rounded-3xl p-8 border border-slate-800 shadow-xl">
-              <h2 class="text-xl font-bold mb-6">Direct Contact Information</h2>
-              
-              <div class="space-y-6 text-sm">
+            <div class="bg-plsgCharcoal-900 text-white rounded-3xl p-8 border border-plsgCharcoal-800 shadow-lg">
+              <span class="text-plsgRed-500 text-xs font-extrabold uppercase tracking-widest block mb-1">Direct Contact</span>
+              <h2 class="text-xl font-extrabold text-white mb-6">Parker Laser Service Group, LLC</h2>
+
+              <div class="space-y-5 text-sm">
+                <!-- Owner -->
+                <div class="flex items-start gap-4">
+                  <div class="w-10 h-10 rounded-xl bg-plsgCharcoal-800 text-plsgRed-500 flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <span class="block text-plsgCharcoal-400 text-xs uppercase font-bold tracking-wider">Leadership</span>
+                    <span class="text-white font-bold text-base">Jose Flores, Owner</span>
+                  </div>
+                </div>
+
                 <!-- Phone -->
                 <div class="flex items-start gap-4">
-                  <div class="w-10 h-10 rounded-xl bg-slate-800 text-cyan-400 flex items-center justify-center shrink-0">
+                  <div class="w-10 h-10 rounded-xl bg-plsgCharcoal-800 text-plsgRed-500 flex items-center justify-center shrink-0">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                       <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
                     </svg>
                   </div>
                   <div>
-                    <span class="block text-slate-400 text-xs uppercase font-semibold tracking-wider">Phone</span>
-                    <!-- EDIT HERE: Your Business Phone Number -->
-                    <span class="text-white font-semibold text-base">[Placeholder: (555) 000-0000]</span>
+                    <span class="block text-plsgCharcoal-400 text-xs uppercase font-bold tracking-wider">Phone</span>
+                    <a href="tel:+18179809974" class="text-white hover:text-plsgRed-500 font-bold text-base transition">(817) 980-9974</a>
                   </div>
                 </div>
 
                 <!-- Email -->
                 <div class="flex items-start gap-4">
-                  <div class="w-10 h-10 rounded-xl bg-slate-800 text-cyan-400 flex items-center justify-center shrink-0">
+                  <div class="w-10 h-10 rounded-xl bg-plsgCharcoal-800 text-plsgRed-500 flex items-center justify-center shrink-0">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                       <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                     </svg>
                   </div>
                   <div>
-                    <span class="block text-slate-400 text-xs uppercase font-semibold tracking-wider">Email &amp; CAD Submissions</span>
-                    <!-- EDIT HERE: Your Business Email -->
-                    <span class="text-white font-semibold text-base">[Placeholder: quotes@parkerlsg.com]</span>
+                    <span class="block text-plsgCharcoal-400 text-xs uppercase font-bold tracking-wider">Email</span>
+                    <a href="mailto:plsg247@gmail.com" class="text-white hover:text-plsgRed-500 font-bold text-base transition">plsg247@gmail.com</a>
                   </div>
                 </div>
 
-                <!-- Address / Region -->
+                <!-- Address -->
                 <div class="flex items-start gap-4">
-                  <div class="w-10 h-10 rounded-xl bg-slate-800 text-cyan-400 flex items-center justify-center shrink-0">
+                  <div class="w-10 h-10 rounded-xl bg-plsgCharcoal-800 text-plsgRed-500 flex items-center justify-center shrink-0">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                       <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
                       <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
                     </svg>
                   </div>
                   <div>
-                    <span class="block text-slate-400 text-xs uppercase font-semibold tracking-wider">Base &amp; Service Area</span>
-                    <span class="text-white font-semibold block">Texas, United States</span>
-                    <!-- EDIT HERE: Add specific city or regional details if desired -->
-                    <span class="text-slate-300">Serving Clients Nationwide &amp; Remotely</span>
+                    <span class="block text-plsgCharcoal-400 text-xs uppercase font-bold tracking-wider">Headquarters</span>
+                    <span class="text-white font-semibold block">609 Kings Gate Rd</span>
+                    <span class="text-plsgCharcoal-200">Willow Park, TX 76087</span>
                   </div>
                 </div>
 
-                <!-- Hours -->
+                <!-- Coverage Area -->
                 <div class="flex items-start gap-4">
-                  <div class="w-10 h-10 rounded-xl bg-slate-800 text-cyan-400 flex items-center justify-center shrink-0">
+                  <div class="w-10 h-10 rounded-xl bg-plsgCharcoal-800 text-plsgRed-500 flex items-center justify-center shrink-0">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
                     </svg>
                   </div>
                   <div>
-                    <span class="block text-slate-400 text-xs uppercase font-semibold tracking-wider">Business Hours</span>
-                    <!-- EDIT HERE: Your Operating Hours -->
-                    <span class="text-white font-semibold block">[Mon – Fri: 8:00 AM – 5:00 PM]</span>
-                    <span class="text-slate-400 text-xs">Sat – Sun: Closed / By Appointment</span>
+                    <span class="block text-plsgCharcoal-400 text-xs uppercase font-bold tracking-wider">Service Coverage Area</span>
+                    <span class="text-white font-semibold block">North, Central, and South America</span>
                   </div>
                 </div>
               </div>
             </div>
 
-            <!-- File Format Tip Card -->
-            <!-- OEM & Engineering Note Card -->
-            <div class="bg-cyan-50 border border-cyan-200 rounded-2xl p-6">
-              <h3 class="text-sm font-bold text-cyan-950 mb-1">Remote &amp; On-Site Engineering Support</h3>
-              <p class="text-xs text-cyan-800 leading-relaxed">
-                Include your laser manufacturer, model, or production workflow goals in your message so we can prepare technical recommendations prior to our call.
+            <!-- QC & Legacy Parts Note Card -->
+            <div class="bg-plsgRed-50 border border-plsgRed-600/25 rounded-2xl p-6">
+              <h3 class="text-sm font-extrabold text-plsgRed-800 mb-1">QC-Certified Parts &amp; Legacy Support</h3>
+              <p class="text-xs text-plsgCharcoal-800 leading-relaxed">
+                All replacement components are tested, verified prior to dispatch, and shipped with a formal QC Inspection &amp; Test Certificate.
               </p>
             </div>
           </div>
@@ -715,34 +881,52 @@
   <!-- ===================================================================== -->
   <!-- FOOTER                                                                -->
   <!-- ===================================================================== -->
-  <footer class="bg-slate-950 text-slate-400 border-t border-slate-800 mt-auto">
+  <footer class="bg-plsgCharcoal-950 text-plsgCharcoal-400 border-t border-plsgCharcoal-800 mt-auto">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-8 border-b border-slate-800/80">
-        
-        <!-- Brand Summary -->
-        <div>
-          <span class="text-lg font-extrabold text-white tracking-tight">
-            PARKER <span class="text-cyan-400">LSG</span>
-          </span>
-          <p class="text-xs text-slate-400 mt-1 max-w-sm">
-            Parker Laser Service Group &bull; Texas, United States &bull; Delivering Exceptional Service &amp; Operational Excellence.
-          </p>
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-8 border-b border-plsgCharcoal-800">
+
+        <!-- Brand & Contact Summary -->
+        <div class="flex items-start gap-3.5">
+          <svg class="w-9 h-9 shrink-0 mt-0.5" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="24" cy="24" r="20" stroke="#6B7280" stroke-width="2.5"/>
+            <path d="M8 31C14.5 23.5 24.5 18 40 16.5" stroke="#C82027" stroke-width="3" stroke-linecap="round"/>
+            <line x1="24" y1="9" x2="24" y2="36" stroke="#C82027" stroke-width="2.2" stroke-linecap="round"/>
+            <circle cx="24" cy="36" r="2.6" fill="#C82027"/>
+            <line x1="13" y1="39" x2="35" y2="39" stroke="#E5E7EB" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>
+          <div>
+            <span class="text-lg font-black text-white tracking-tight block">
+              PARKER <span class="text-plsgRed-500">LASER SERVICE GROUP, LLC</span>
+            </span>
+            <p class="text-xs text-plsgCharcoal-200 mt-1">
+              609 Kings Gate Rd, Willow Park, TX 76087 &bull; Jose Flores, Owner
+            </p>
+            <p class="text-xs text-plsgCharcoal-400 mt-1">
+              <a href="mailto:plsg247@gmail.com" class="hover:text-white transition">plsg247@gmail.com</a>
+              <span class="mx-1.5">|</span>
+              <a href="tel:+18179809974" class="hover:text-white transition">(817) 980-9974</a>
+            </p>
+          </div>
         </div>
 
         <!-- Quick Tab Navigation Links -->
-        <div class="flex flex-wrap gap-6 text-sm font-medium">
-          <button onclick="switchTab('home')" class="hover:text-cyan-400 transition">Home</button>
-          <button onclick="switchTab('services')" class="hover:text-cyan-400 transition">Services</button>
-          <button onclick="switchTab('about')" class="hover:text-cyan-400 transition">About Us</button>
-          <button onclick="switchTab('contact')" class="hover:text-cyan-400 transition">Contact</button>
+        <div class="flex flex-wrap gap-6 text-sm font-semibold">
+          <button onclick="switchTab('home')" class="hover:text-white transition">Home</button>
+          <button onclick="switchTab('services')" class="hover:text-white transition">Services &amp; Parts</button>
+          <button onclick="switchTab('equipment')" class="hover:text-white transition">Equipment &amp; Industries</button>
+          <button onclick="switchTab('contact')" class="hover:text-white transition">Contact</button>
         </div>
 
       </div>
 
-      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
-        <p>&copy; 2024–2026 Parker Laser Service Group (Parker LSG). All rights reserved.</p>
-        <!-- EDIT HERE: Footer Contact Snippet -->
-        <p class="text-slate-500">Texas, United States &bull; [Placeholder: (555) 000-0000 &bull; quotes@parkerlsg.com]</p>
+      <div class="pt-8 space-y-3 text-xs">
+        <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-plsgCharcoal-400">
+          <p>&copy; 2026 Parker Laser Service Group, LLC. All rights reserved.</p>
+          <p>Serving North, Central, and South America</p>
+        </div>
+        <p class="text-plsgCharcoal-400/80 leading-relaxed">
+          Independent service provider. Not affiliated with the original equipment manufacturers; all trademarks are the property of their respective owners.
+        </p>
       </div>
     </div>
   </footer>
@@ -752,44 +936,41 @@
   <!-- ===================================================================== -->
   <script>
     /**
-     * Switches the active view between the 4 tabs ('home', 'services', 'about', 'contact'),
-     * updates the URL hash for direct linking, and updates desktop & mobile nav states.
+     * Switches active view between the 4 tabs ('home', 'services', 'equipment', 'contact'),
+     * updates URL hash, and highlights active desktop & mobile nav states.
      */
     function switchTab(tabName, updateHash = true) {
-      const validTabs = ['home', 'services', 'about', 'contact'];
+      const validTabs = ['home', 'services', 'equipment', 'contact'];
       if (!validTabs.includes(tabName)) {
         tabName = 'home';
       }
 
       // 1. Hide all tab panels
-      const panels = document.querySelectorAll('.tab-panel');
-      panels.forEach(panel => {
+      document.querySelectorAll('.tab-panel').forEach(panel => {
         panel.classList.remove('active');
       });
 
-      // 2. Show the requested tab panel
+      // 2. Show selected tab panel
       const targetPanel = document.getElementById('tab-' + tabName);
       if (targetPanel) {
         targetPanel.classList.add('active');
       }
 
       // 3. Update Desktop Navigation Styles
-      const desktopBtns = document.querySelectorAll('.nav-btn');
-      desktopBtns.forEach(btn => {
+      document.querySelectorAll('.nav-btn').forEach(btn => {
         if (btn.getAttribute('data-tab') === tabName) {
-          btn.className = 'nav-btn px-4 py-2.5 rounded-lg text-sm font-semibold transition-all duration-200 bg-cyan-500/15 text-cyan-400 border border-cyan-500/30';
+          btn.className = 'nav-btn px-4 py-2.5 rounded-xl text-sm font-semibold transition-all duration-200 bg-plsgRed-50 text-plsgRed-700 border border-plsgRed-600/25';
         } else {
-          btn.className = 'nav-btn px-4 py-2.5 rounded-lg text-sm font-semibold text-slate-300 hover:text-white hover:bg-slate-800/80 border border-transparent transition-all duration-200';
+          btn.className = 'nav-btn px-4 py-2.5 rounded-xl text-sm font-semibold text-plsgCharcoal-600 hover:text-plsgCharcoal-900 hover:bg-plsgCharcoal-50 border border-transparent transition-all duration-200';
         }
       });
 
       // 4. Update Mobile Navigation Styles
-      const mobileBtns = document.querySelectorAll('.mobile-nav-btn');
-      mobileBtns.forEach(btn => {
+      document.querySelectorAll('.mobile-nav-btn').forEach(btn => {
         if (btn.getAttribute('data-tab') === tabName) {
-          btn.className = 'mobile-nav-btn w-full text-left px-4 py-3 rounded-xl text-base font-semibold bg-cyan-500/15 text-cyan-400';
+          btn.className = 'mobile-nav-btn w-full text-left px-4 py-3 rounded-xl text-base font-bold bg-plsgRed-50 text-plsgRed-700';
         } else {
-          btn.className = 'mobile-nav-btn w-full text-left px-4 py-3 rounded-xl text-base font-semibold text-slate-300 hover:bg-slate-800';
+          btn.className = 'mobile-nav-btn w-full text-left px-4 py-3 rounded-xl text-base font-semibold text-plsgCharcoal-800 hover:bg-plsgCharcoal-50';
         }
       });
 
@@ -798,11 +979,11 @@
         history.replaceState(null, '', '#' + tabName);
       }
 
-      // 6. Scroll smoothly to top when switching tabs
+      // 6. Scroll smoothly to top
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
-    // Support opening directly to #services, #about, or #contact via URL hash
+    // Support direct tab links (#home, #services, #equipment, #contact)
     window.addEventListener('DOMContentLoaded', () => {
       const initialHash = window.location.hash.replace('#', '').toLowerCase();
       if (initialHash) {
@@ -818,7 +999,7 @@
     });
 
     /**
-     * Toggles the mobile hamburger dropdown menu
+     * Toggles mobile hamburger dropdown menu
      */
     function toggleMobileMenu() {
       const menu = document.getElementById('mobile-menu');
@@ -831,27 +1012,21 @@
     }
 
     /**
-     * Handles client-side Quote Form submission with clean confirmation message
+     * Handles client-side Service & Parts inquiry submission
      */
     function handleQuoteSubmit(event) {
       event.preventDefault();
-      const form = document.getElementById('quote-form');
-      const successMsg = document.getElementById('form-success-msg');
-
-      // Hide form and show confirmation box
-      form.classList.add('hidden');
-      successMsg.classList.remove('hidden');
+      document.getElementById('quote-form').classList.add('hidden');
+      document.getElementById('form-success-msg').classList.remove('hidden');
     }
 
     /**
-     * Resets the contact form so another quote can be submitted
+     * Resets contact form for a new inquiry
      */
     function resetContactForm() {
       const form = document.getElementById('quote-form');
-      const successMsg = document.getElementById('form-success-msg');
-
       form.reset();
-      successMsg.classList.add('hidden');
+      document.getElementById('form-success-msg').classList.add('hidden');
       form.classList.remove('hidden');
     }
   </script>
